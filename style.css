@@ -1,0 +1,83 @@
+* { box-sizing:  border-box;}
+
+body { margin: 0;}
+
+
+
+.container {
+    display: grid;
+    height: 100vh;
+    grid-template-areas: 
+        "current-day current-day"
+        "day-plus-one day-plus-two";
+    background-color: dodgerblue;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 5px;
+    padding: 5px;
+    
+    
+}
+
+
+.current-day{ grid-area:current-day;}
+.day-plus-1{ grid-area: day-plus-one;}
+.day-plus-2{grid-area: day-plus-two;}
+
+.current-day{
+    background-color: azure;
+    overflow-y: auto;
+}
+
+.day-plus-1{
+    background-color: azure;
+    overflow-y: auto;
+}
+
+.day-plus-2{
+    background-color: azure;
+    overflow-y: auto;
+}
+
+.block {
+    width: 60%;
+    height: 80px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(85, 131, 115);
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin: 0 auto 10px;
+
+}
+
+.work-block{
+    background: repeating-linear-gradient(
+    45deg,
+    #868aa5,
+    #868aa5 10px,
+    #4a4d5e 10px,
+    #4a4d5e 20px
+    );
+}
+
+.day-title{
+    text-align: center;
+    margin: 10px;
+    font-size:1.2 rem ;
+}
+
+.eventbutton{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: aliceblue;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+
