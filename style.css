@@ -26,22 +26,53 @@ body { margin: 0;}
 
 .current-day{
     background-color: azure;
-    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
 }
 
-.day-plus-1{
+.timeline-scroller{
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    
+}
+
+.timeline{
+    position: relative;
+}
+
+.timeline .block{
+    position: absolute;
+    left: 35px;
+    right: 10px;
+    width: auto;
+    margin: 0;
+
+}
+.hour-label{
+    height: 60px;
+    border-top: 1px solid #4c5563;
+    font-size: 0.75rem;
+    color: #666;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+.day-plus-1{    
     background-color: azure;
     overflow-y: auto;
+    
 }
 
 .day-plus-2{
     background-color: azure;
     overflow-y: auto;
+    
 }
 
 .block {
     width: 60%;
-    height: 80px;
+    height: 60px;
     display:flex;
     align-items: center;
     justify-content: center;
@@ -66,7 +97,7 @@ body { margin: 0;}
 .day-title{
     text-align: center;
     margin: 10px;
-    font-size:1.2 rem ;
+    font-size:1.2rem ;
 }
 
 .eventbutton{

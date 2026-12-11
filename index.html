@@ -11,25 +11,53 @@
         <div class = "container">
             <div class = "current-day">
                 <h2 class = "day-title">Today</h2>
-                <div class = "block">Gym</div>
+                <div class = "timeline-scroller">
+                    <div class = "timeline">
+                        <div class = "hour-label">00</div>
+                        <div class = "hour-label">01</div>
+                        <div class = "hour-label">02</div>
+                        <div class = "hour-label">03</div>
+                        <div class = "hour-label">04</div>
+                        <div class = "hour-label">05</div>
+                        <div class = "hour-label">06</div>
+                        <div class = "hour-label">07</div>
+                        <div class = "hour-label">08</div>
+                        <div class = "hour-label">09</div>
+                        <div class = "hour-label">10</div>
+                        <div class = "hour-label">11</div>
+                        <div class = "hour-label">12</div>
+                        <div class = "hour-label">13</div>
+                        <div class = "hour-label">14</div>
+                        <div class = "hour-label">15</div>
+                        <div class = "hour-label">16</div>
+                        <div class = "hour-label">17</div>
+                        <div class = "hour-label">18</div>
+                        <div class = "hour-label">19</div>
+                        <div class = "hour-label">20</div>
+                        <div class = "hour-label">21</div>
+                        <div class = "hour-label">22</div>
+                        <div class = "hour-label">23</div>
+                        <!-- starts (top) hours since 00 x 60 (height of each hour block) -->
+                        <!-- ends (height) just length in minutes, will cover that many pixels. 1min = 1px -->
+                        <div class = "block" style = "top: 378px; height: 120px">Gym</div>
+                        <div class = "block work-block" style = "top: 720px; height: 600px">Work</div>
+                    </div>
+                </div>
+            </div>
+            <div class = "day-plus-1">
+                <h2 class = "day-title">Tomorrow</h2>
+                <div class = "block">Read</div>
+                <div class = "block">Run</div>
+                <div class = "block">Read</div>
+            </div>
+            <div class = "day-plus-2">
+                <h2 class = "day-title">Day after Tomorrow</h2>
+                <div class = "block">Draw</div>
                 <div class = "block">Read</div>
                 <div class = "block work-block">Work</div>
-
+                <div class = "block">Gym</div>
+                <div class = "block">Run</div>
             </div>
-                <div class = "day-plus-1">
-                    <h2 class = "day-title">Tomorrow</h2>
-                    <div class = "block">Read</div>
-                    <div class = "block">Run</div>
-                    <div class = "block">Read</div>
-                </div>
-                <div class = "day-plus-2">
-                    <h2 class = "day-title">Day after Tomorrow</h2>
-                    <div class = "block">Draw</div>
-                    <div class = "block">Read</div>
-                    <div class = "block work-block">Work</div>
-                    <div class = "block">Gym</div>
-                    <div class = "block">Run</div>
-                </div>
             <button class ="eventbutton">+</button>
         </div>
     </body>
